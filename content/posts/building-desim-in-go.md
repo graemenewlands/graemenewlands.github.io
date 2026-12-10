@@ -253,6 +253,16 @@ To verify behavioral fidelity against SimPy, the repository includes:
 
 ---
 
+## Live Interactive Demo: Message Queue & Worker Pool in WebAssembly
+
+To see `desim`'s lockstep worker goroutines, `Store` / `PriorityStore` scheduling, and `TrackStore` telemetry running live in the browser, try the WebAssembly visualizer built with `desim`:
+
+👉 **[Launch the Message Queue & Worker Pool Visualizer (desim WASM)](/queue/)**
+
+Messages with 1–5 iterations of work arrive onto a bounded queue, drain across a configurable worker pool, and stream out as they finish. You can inject bursts or click the queue to add work, click individual workers to pause/resume them mid-message, switch live between **FIFO**, **Shortest Job First**, and **Longest Job First** to watch head-of-line blocking dissolve, and open the **Queue Inspector** to watch Little's Law (`L = λ · W`) converge in real time.
+
+---
+
 ## Try It Out
 
 ```bash

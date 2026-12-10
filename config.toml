@@ -19,27 +19,33 @@ theme = "ananke"
     url = "/posts/"
     weight = 1
   [[menu.main]]
-    identifier = "ops5-apps"
-    name = "OPS5 Apps"
+    identifier = "apps"
+    name = "Apps"
     url = "#"
     weight = 2
   [[menu.main]]
-    parent = "ops5-apps"
+    parent = "apps"
     identifier = "cassandra"
     name = "Cassandra Simulator"
     url = "/cassandra/"
     weight = 1
   [[menu.main]]
-    parent = "ops5-apps"
+    parent = "apps"
     identifier = "life"
     name = "Game of Life"
     url = "/life/"
     weight = 2
   [[menu.main]]
-    parent = "ops5-apps"
+    parent = "apps"
     identifier = "schema"
     name = "Schema Synthesizer"
     url = "/schema/"
     weight = 3
+  [[menu.main]]
+    parent = "apps"
+    identifier = "queue"
+    name = "Message Queue (desim)"
+    url = "/queue/"
+    weight = 4
 
 
