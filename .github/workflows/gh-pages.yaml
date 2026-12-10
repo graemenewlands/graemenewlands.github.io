@@ -23,6 +23,7 @@ jobs:
         with:
           hugo-version: 'latest'
           extended: true
+          dart-sass-version: '1.109.0'
 
       - name: Build
         run: hugo --minify
